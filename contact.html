@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact | Visit Lesotho</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <img src="images/logo.jpeg" alt="Visit Lesotho logo">
+
+    <div>
+        <b>Visit Lesotho</b><br>
+        <small>Kingdom in the Sky</small>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+
+        <button class="btn btn-primary btn-sm" id="darkMode">
+            Dark Mode
+        </button>
+    </nav>
+</header>
+
+<main class="container py-4">
+
+    <section>
+
+        <h1>Plan Your Visit</h1>
+
+        <p class="intro">Contact us for information about visiting Lesotho.</p>
+
+        <div class="cards">
+
+            <article>
+
+                <h2>Contact Information</h2>
+
+                <p>Address: Kingsway Road, Maseru 100, Lesotho</p>
+
+                <p>Phone: +266 2231 2345</p>
+
+                <p>Email: info@visitlesotho.ls</p>
+
+                <p>Hours: Monday–Friday, 8:00 AM–5:00 PM</p>
+
+                <h3>Travel Information</h3>
+
+                <p>The best time to visit Lesotho is between December and March. The days are warm and the mountains are green.</p>
+
+            </article>
+
+            <article>
+
+                <h2>Send Us a Message</h2>
+
+                <form id="contactForm">
+
+                    <label>Your name</label>
+                    <input id="name" required>
+
+                    <label>Email</label>
+                    <input id="email" type="email" required>
+
+                    <label>Phone</label>
+                    <input id="phone">
+
+                    <label>Message</label>
+                    <textarea id="message" required></textarea>
+
+                    <button class="btn btn-primary" type="submit">
+                        Send Message
+                    </button>
+
+                    <p id="contactResult"></p>
+
+                </form>
+
+            </article>
+
+            <article>
+
+                <h2>Book a Visit</h2>
+
+                <form id="bookingForm">
+
+                    <label>Full name</label>
+                    <input required>
+
+                    <label>Email</label>
+                    <input type="email" required>
+
+                    <label>Choose a destination</label>
+
+                    <select id="bdestination" required>
+
+                        <option value="">Choose a place</option>
+                        <option>Sani Pass</option>
+                        <option>Thabana Ntlenyana</option>
+                        <option>Katse Dam</option>
+                        <option>Maletsunyane Falls</option>
+                        <option>Sehlabathebe National Park</option>
+                        <option>Tshehlanyane Nature Reserve</option>
+
+                    </select>
+
+                    <label>Number of people</label>
+                    <input type="number" min="1" value="1">
+
+                    <label>Visit date</label>
+                    <input type="date">
+
+                    <button class="btn btn-primary" type="submit">
+                        Send Booking
+                    </button>
+
+                    <p id="bookingResult"></p>
+
+                </form>
+
+            </article>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p><b>Visit Lesotho</b> - Kingdom in the Sky</p>
+    <p>Discover the Beauty of Lesotho</p>
+    <p>© 2026 Lesotho Tourism. All Rights Reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
